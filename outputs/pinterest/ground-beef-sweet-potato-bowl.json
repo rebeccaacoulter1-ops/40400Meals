@@ -14,7 +14,7 @@
   "image_alt_text": "High-protein ground beef and roasted sweet potato bowl with cottage cheese, avocado, and Taj\u00edn.",
   "variant_id": "v1",
   "variant_number": 1,
-  "scheduled_at": "2026-12-31T20:49:08.250820+00:00",
+  "scheduled_at": "2027-01-01T21:11:45.032177+00:00",
   "pin_template": "classic",
   "pin_headline": "High-Protein Ground Beef Sweet Potato Bowl",
   "pin_filename": "ground-beef-sweet-potato-bowl-pinterest-pin.png",
@@ -22,18 +22,18 @@
   "image_path": "outputs/images/pinterest/ground-beef-sweet-potato-bowl-pinterest-pin.png",
   "image_mime_type": "image/png",
   "design_brain": {
-    "template_name": "P10 Christmas",
-    "template_type": "seasonal",
-    "season": "christmas",
-    "month": 12,
+    "template_name": "P01 Classic Recipe v1.0",
+    "template_type": "evergreen",
+    "season": "winter",
+    "month": 1,
     "recipe_category": "lunch",
     "image_style": "bright realistic food photography",
     "photo_composition": "45-degree angle",
     "color_mood": "warm rich premium recipe-blog color with natural variation",
     "accent_colors": [
       "#FFFFFF",
-      "#B91C1C",
-      "#166534"
+      "#E8F1F2",
+      "#1F2937"
     ],
     "text_style": "clean and modern",
     "overlay_style": "minimal",
